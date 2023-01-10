@@ -1,1 +1,3 @@
-Welcome to the react-pelcro-js wiki!
+# Current release flow using semantic release
+
+_describe in details_
