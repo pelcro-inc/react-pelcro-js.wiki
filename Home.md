@@ -1,3 +1,3 @@
-# Current release flow using semantic release
+# Deployment process
 
 _describe in details_
