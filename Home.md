@@ -10,22 +10,19 @@ Assume the next release version is `vX.X.X`.
 
 ### Create Feature Branch and PR for Review
 
-- Create a `feature` branch named `feature/YYYYMMDD_feature_name` and push it to origin.
+- Create a `feature` branch named `feature/YYYYMMDD_feature_name` from the `develop` branch and push it to origin.
 - Implement the feature in your branch.
 - Test your changes locally.
-- Merge the feature branch into the `staging` branch and push to origin for testing.
-- Notify the QA team that the feature is ready for testing on the staging environment.
+- Merge the feature branch into the `beta` branch and push it to origin.
+- This will trigger a new beta release that can be consumed and tested on the default UI.
+- Notify the QA team that the feature is ready for testing in the beta environment.
 - Once the feature is fully tested and all bugs are resolved:
-  - Create a pull request from your feature branch to the `develop` branch, including all necessary details.
-  - Notify your colleagues that the PR is ready for review.
-
-### Merge PRs to `develop`
-
-- Once all PRs intended for the release are reviewed, merge them into the `develop` branch.
+  - Create a pull request from the `beta` branch to the `develop` branch, including all necessary details.
+  - After the PR is approved, merge it into the `develop` branch.
+  - Then, merge the `develop` branch into the `master` branch.
 
 ### Deploy the Release
 
-- Simply merge the `develop` branch into `master`.
 - The release process, including version tagging, changelog updates, and deployment, will be handled automatically by our [semantic release](https://semantic-release.gitbook.io/) setup through [GitHub Actions](https://github.com/pelcro-inc/react-pelcro-js/actions).
 - Finally, validate that the release is live on production after the deployment is completed.
 
